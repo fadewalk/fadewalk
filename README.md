@@ -1,10 +1,5 @@
 <div align="center">
 
-
-## GitHub
-
-<div align="center">
-
 <img width="340" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fadewalk&layout=compact&langs_count=8&hide=html,css,mdx,scss&bg_color=FFFFFF&border_color=D1D9E0&title_color=1F2328&text_color=59636E" alt="" />
 <img width="380" src="https://streak-stats.demolab.com?user=fadewalk&background=FFFFFF&border=D1D9E0&stroke=D1D9E0&ring=0969DA&fire=FB8C00&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=0969DA&sideLabels=0969DA&dates=59636E&date_format=Y.n.j" alt="" />
 <img width="720" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=fadewalk&theme=github" alt="" />
