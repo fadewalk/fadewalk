@@ -11,17 +11,7 @@
 
 ---
 
-## 我维护的项目
 
-| 项目 | 简介 | 栈 |
-| --- | --- | :-: |
-| **[tidemargin](https://github.com/fadewalk/tidemargin)** | 容量评审：跨域水位、余量天数、证据链与审批闭环 | Go |
-| **[drrehearsal](https://github.com/fadewalk/drrehearsal)** | 容灾演练即代码：切换流程写成 YAML，产出实测 RTO/RPO 与哈希证据链 | Go |
-| **[inferpass](https://github.com/fadewalk/inferpass)** | 推理上线前的容量闸门：goodput、headroom 与 $/M tokens 预估 | Python |
-| **[kube-osprey](https://github.com/fadewalk/kube-osprey)** | 单二进制的 Kubernetes 多集群工作台 | TypeScript / Go |
-| **[gengfu](https://github.com/fadewalk/gengfu)** | 告警聚合与 AI 事件管理 | Python |
-
----
 
 ## GitHub
 
